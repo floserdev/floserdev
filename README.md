@@ -33,7 +33,7 @@
 <div align="center">
 <br />
 
-<img align="center" width="35%" src="https://count.getloli.com/get/@floserdev?theme=rule34">
+<img align="center" width="35%" src="https://count.getloli.com/@floserdev?theme=booru-r6gdrawfriends">
 
 <br />
 </div>
