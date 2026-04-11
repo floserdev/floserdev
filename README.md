@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="https://readme-typing-svg.herokuapp.com?font=Plus+Jakarta+Sans&weight=700&pause=1000&color=000000&width=435&lines=Hi+there%2C+I'm+Floser." alt="Typing SVG" />
+  <img width="100%" src="https://readme-typing-svg.herokuapp.com?font=Plus+Jakarta+Sans&weight=700&pause=1000&center=true&vCenter=true&color=000000&width=435&lines=Hi+there%2C+I'm+Floser." alt="Typing SVG" />
 </div>
 
 <div align="center" width="100%">
