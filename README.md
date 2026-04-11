@@ -1,10 +1,10 @@
 <div align="center">
 
-# 🌠 Roxza :: The Backend Architect
+<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=ROXZA&fontSize=90&animation=fadeIn&fontAlignY=35&theme=dark&bg_color=0D1117" />
+# 🌠 Roxza
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=5BCDEC&center=true&vCenter=true&width=500&lines=Mastering+Node.js+%26+TypeScript;Building+Scalable+Architectures;Vue+%26+React+Specialist;Dreaming+in+Code)](https://git.io/typing-svg)
+### `Senior Backend Architect | Vue & React Specialist`
 
 ---
 
