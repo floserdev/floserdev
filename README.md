@@ -16,15 +16,18 @@
 </samp>
 
 <div align="center">
-  <a href="https://discord.com/users/350945523810959361" target="_blank">
-    <img width="13%" src="https://img.shields.io/badge/Discord%20-000000.svg?&style=for-the-badge&logo=discord&logoColor=5BCDEC">
+ <a href="https://discord.com/users/928259219038302258" target"_blank">
+  <img width="13%" src="https://img.shields.io/badge/Discord%20-000000.svg?&style=flat&logo=discord&logoColor=white">
+ </a>
+  <a href="https://wa.me/message/IMGAXZOIP7ICI1" target"_blank">
+   <img width="16%" src="https://img.shields.io/badge/Whatsapp%20-000000.svg?&style=flat&logo=whatsapp&logoColor=white">
   </a>
-  <a href="mailto:hello@roxza.me" target="_blank">
-    <img width="13%" src="https://img.shields.io/badge/Email%20-000000.svg?&style=for-the-badge&logo=gmail&logoColor=5BCDEC">
+  <a href="https://open.spotify.com/user/vwuht447wffml59xtfokakivv?si=d5446f23a05741cc" target"_blank">
+   <img width="13%" src="https://img.shields.io/badge/Spotify%20-000000.svg?&style=flat&logo=spotify&logoColor=white">
   </a>
-  <a href="https://roxza.me" target="_blank">
-    <img width="13%" src="https://img.shields.io/badge/Portfolio%20-000000.svg?&style=for-the-badge&logo=googlechrome&logoColor=5BCDEC">
-  </a>
+ <a href="https://www.instagram.com/_berknt/" target"_blank">
+  <img width="16%" src="https://img.shields.io/badge/Instagram%20-000000.svg?&style=flat&logo=instagram&logoColor=white">
+ </a>
 </div>
 
 <div align="center">
