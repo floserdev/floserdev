@@ -33,7 +33,7 @@
 <div align="center">
 <br />
 
-<img align="center" width="35%" src="https://count.getloli.com/@floserdev?theme=booru-r6gdrawfriends">
+<img align="center" width="35%" src="https://count.getloli.com/@floserdev?name=floserdev&theme=booru-r6gdrawfriends&padding=7&offset=0&align=top&scale=1.3&pixelated=1&darkmode=auto">
 
 <br />
 </div>
